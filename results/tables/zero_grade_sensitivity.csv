@@ -1,0 +1,7 @@
+,All grades: estimate,Positive grades only: estimate
+C(studytime)[T.2],0.8014,0.8058
+C(studytime)[T.3],1.6131,1.3542
+C(studytime)[T.4],1.3939,1.188
+C(schoolsup)[T.yes],-1.1624,-1.1965
+C(internet)[T.yes],0.4676,0.4086
+absences,-0.0422,-0.0859

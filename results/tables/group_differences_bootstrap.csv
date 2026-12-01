@@ -1,0 +1,5 @@
+Comparison,n (first group),n (second group),Mean difference,Bootstrap 95% CI lower,Bootstrap 95% CI upper,Cohen's d
+Study 5–10 h minus under 2 h,97,212,2.3825,1.7335,3.0347,0.7907
+11+ absences minus 0–10,49,600,-1.3553,-2.0635,-0.6272,-0.4218
+School educational support: yes minus no,68,581,-0.6999,-1.3279,-0.1184,-0.217
+Internet at home: yes minus no,498,151,1.1462,0.5408,1.7596,0.3586

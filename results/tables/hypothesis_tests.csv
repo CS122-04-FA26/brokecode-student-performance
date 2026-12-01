@@ -1,0 +1,5 @@
+Variable,Test,Effect measure,Effect,Raw p-value,Holm p-value,Reject null at 0.05
+studytime,Spearman,Rank correlation,0.2747,0.0,0.0,True
+absences,Spearman,Rank correlation,-0.1585,0.0,0.0001,True
+schoolsup,Welch t-test,Mean difference: yes - no,-0.6999,0.0268,0.0268,True
+internet,Welch t-test,Mean difference: yes - no,1.1462,0.0003,0.0006,True
